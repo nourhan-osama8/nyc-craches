@@ -1,0 +1,25 @@
+[project]
+name = "nyc-crashes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nourhan", email = "nourhanosamaabd88@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "geopandas>=1.2.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "plotly>=7.2.0",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "shapely>=2.2.0",
+    "streamlit>=1.67.0",
+]
+
+[project.scripts]
+nyc-crashes = "nyc_crashes:main"
+
