@@ -20,7 +20,7 @@ A data-exploration project on **91,317 police-reported crashes in New York City 
 | `pyproject.toml`, `uv.lock` | Exact package versions, managed with [uv](https://docs.astral.sh/uv/). |
 
 ---
-
+## Live App: https://nyc-craches-iti-data-project.streamlit.app/
 ## 🔎 The eight questions
 
 | # | Question | Short answer |
